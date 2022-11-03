@@ -1,6 +1,6 @@
 # ***Isocompy***
 
-This repository contains .....
+Isocompy is a tool to ...
 
 ---
 ---
