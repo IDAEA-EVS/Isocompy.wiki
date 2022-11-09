@@ -1,6 +1,6 @@
 # ***Isocompy***
 
-Isocompy is a tool to ...
+Isocompy focuses on user defined (such as meteorological, spatial, etc.) and isotopic composition variables analysis and generating the regression – statistical estimation models.
 
 ---
 ---
