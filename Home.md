@@ -9,7 +9,7 @@ Isocompy focuses on user defined (such as meteorological, spatial, etc.) and iso
 \
 Name: Isocompy
 
-version: 1.0
+version: 1.0.0
 
 Author: Ashkan Hassanzadeh   
 
