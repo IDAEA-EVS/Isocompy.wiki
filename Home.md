@@ -22,6 +22,13 @@ License: agpl-3.0
 ---
 ---
 
+## ***Citation:***
+\
+Hassanzadeh, A., Valdivielso, S., Vázquez-Suñé, E., Criollo, R., Corbella, M., 2023. An open source Python library for environmental isotopic modelling. Sci. Reports 2023 131 13, 1–19. https://doi.org/10.1038/s41598-023-29073-2
+
+---
+---
+
 ## ***Installation:***
 \
 pip can be used for the installation:
